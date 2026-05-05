@@ -1,0 +1,4 @@
+namr:namrata
+class:TE
+subject:wad
+dis:this is file one
